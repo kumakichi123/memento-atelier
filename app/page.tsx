@@ -9,11 +9,11 @@ const steps = [
   },
   {
     title: "プレビューをチェック",
-    description: "AIが生成した案を共有。β期間中は無料でリテイク1回まで対応します。",
+    description: "AIが生成した案を共有。β期間中は無料でリテイク対応します。",
   },
   {
     title: "仕立ててお届け",
-    description: "国内工房でプリント＆仕立て。検品後、最短3営業日でご指定住所に直送します。",
+    description: "国内工房でプリント＆仕立て。検品後、ご指定住所に直送します。",
   },
 ];
 
@@ -79,7 +79,7 @@ export default function Page() {
               </span>
               <h2 className="text-2xl font-semibold text-gray-900 md:text-3xl">完成までのステップ</h2>
               <p className="max-w-2xl text-sm text-gray-600 md:text-base">
-                すべてオンラインで完結。β登録者さまには専用チャットでスタイリストが伴走します。
+                すべてオンラインで完結します。
               </p>
             </div>
             <div className="mt-12 grid gap-6 md:grid-cols-4">
